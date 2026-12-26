@@ -1,0 +1,25 @@
+﻿# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+.venv*/
+venv/
+venv*/
+venv_old/
+
+# Secrets
+.env
+.env.*
+
+# Database and uploaded files
+**/db.sqlite3
+**/media/
+
+# VS Code
+.vscode/
+# Project datasets - keep private until permission is confirmed
+App/model/*.csv
+# College documents - keep private for now
+Document/

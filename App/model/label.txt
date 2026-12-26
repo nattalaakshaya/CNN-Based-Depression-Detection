@@ -1,0 +1,7 @@
+Addictive disorder = 0
+Anxiety disorder = 1
+Healthy control = 2
+Mood disorder = 3
+Obsessive compulsive disorder = 4
+Schizophrenia = 5
+Trauma and stress related disorder = 6
